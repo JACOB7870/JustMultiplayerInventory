@@ -1,0 +1,8 @@
+name: JustMultiplayerInventory
+version: 1.1
+main: me.Jacob7870.justMultiplayerInventory.JustMultiplayerInventory
+api-version: 1.21
+commands:
+  multiplayerinventory:
+    description: Opens the shared multiplayer inventory.
+    aliases: [mi, mpinv]

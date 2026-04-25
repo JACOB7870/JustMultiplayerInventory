@@ -1,0 +1,4 @@
+# --- JustMultiplayerInventory Config ---
+
+# Enable or disable the shared inventory
+enabled: true
